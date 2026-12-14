@@ -10,11 +10,12 @@
 
 | № | Проект | Навыки | Ссылка |
 |---|--------|--------|--------|
-| 01 | **Chatty** — спецификация требований | SRS, UML Use Case, атрибуты качества, бизнес-правила, глоссарий | [01-chatty-requirements](./01-chatty-requirements) |
-| 02 | **Накарабине** — моделирование данных интернет-магазина | ER-диаграммы (Чен, Crow’s Foot), 3НФ, словарь данных | [02-nakarabine-data](./02-nakarabine-data) |
-| 03 | **Otium** — постановка задачи на разработку API | REST API, Swagger, диаграмма последовательности, постановка задачи | [03-otium-api](./03-otium-api) |
-| 04 | **Вита** — бэклог приложения для сети клиник | User Story Map, MVP, DFD, прототипы | [04-agile-vita](./04-agile-vita) |
-| 05 | **BPMN** — моделирование процессов | BPMN (as-is / to-be), UML State Machine, точки автоматизации | [05-bpmn-processes](./05-bpmn-processes) |
+| 01 | **Спецификация требований и Use Case (кейс Chatty)** | SRS, функциональные требования, UML Use Case, атрибуты качества, бизнес-правила, глоссарий | [01-chatty-requirements](./01-chatty-requirements) |
+| 02 | **Моделирование данных и 3НФ (кейс «Накарабине»)** | ER-диаграммы (Чен, Crow’s Foot), 3НФ, словарь данных | [02-nakarabine-data](./02-nakarabine-data) |
+| 03 | **Постановка задачи на разработку API (кейс Otium)** | REST API, Swagger, диаграмма последовательности, постановка задачи | [03-otium-api](./03-otium-api) |
+| 04 | **Бэклог и MVP приложения (кейс «Вита»)** | User Story Map, MVP, DFD (контекстная и логическая), прототипы | [04-vita-backlog](./04-vita-backlog) |
+| 05 | **Моделирование бизнес-процессов (BPMN)** | BPMN (as-is / to-be), UML State Machine, точки автоматизации | [05-bpmn-processes](./05-bpmn-processes) |
+| 06 | **Тест-план и тестирование (кейс «Капсула»)** | Тест-план, тестирование по тест-плану | [06-capsule-testing](./06-capsule-testing) |
 
 ## Навыки
 
